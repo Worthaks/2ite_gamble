@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Gamble</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- JACKPOT VIDEO OVERLAY -->
+<div id="jackpotOverlay">
+    <video id="jackpotVideo">
+        <source src="videos/jackpot.mp4" type="video/mp4">
+    </video>
+</div>
+
+<body>
+
+<div class="casino">
+    <h1 class="title">ACE ROLLER</h1>
+
+    <div class="info">
+        💰 Credit: <span id="credits">300</span> |
+        🎲 Bet: <span id="bet">20</span> |
+        💎 Jackpot: <span id="jackpot">2000</span>
+    </div>
+
+    <!-- 3x3 SLOT GRID -->
+    <div class="slots grid">
+        <div class="slot"><span id="s0">🍒</span></div>
+        <div class="slot"><span id="s1">🍋</span></div>
+        <div class="slot"><span id="s2">🔔</span></div>
+
+        <div class="slot"><span id="s3">💎</span></div>
+        <div class="slot"><span id="s4">7️⃣</span></div>
+        <div class="slot"><span id="s5">🍒</span></div>
+
+        <div class="slot"><span id="s6">🍋</span></div>
+        <div class="slot"><span id="s7">🔔</span></div>
+        <div class="slot"><span id="s8">💎</span></div>
+    </div>
+
+    <div class="controls">
+        <button id="betMinus">-</button>
+        <button id="spinBtn">Spin!</button>
+        <button id="betPlus">+</button>
+    </div>
+
+    <p id="result"></p>
+</div>
+
+<!-- SOUND EFFECTS -->
+<audio id="spinSound" src="sounds/spin.mp3"></audio>
+<audio id="winSound" src="sounds/win.mp3"></audio>
+<audio id="jackpotSound" src="sounds/jackpot.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

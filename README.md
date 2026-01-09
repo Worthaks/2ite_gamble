@@ -1,1 +1,3 @@
-# 2ite_gamble
+Super slot machine
+
+no spamming spin
